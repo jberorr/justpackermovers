@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "256958228317",
+    "project_id": "just-packer-movers",
+    "storage_bucket": "just-packer-movers.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256958228317:android:903c241877b5524264eab4",
+        "android_client_info": {
+          "package_name": "com.justpackermover.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "256958228317-j6hpo87cl74fe50ig906ese558ificb5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.justpackermover.app",
+            "certificate_hash": "72520ebbbde9514806c3535efc9fdea208ee229c"
+          }
+        },
+        {
+          "client_id": "256958228317-ijp69hvrsd9v0asb6ac4ffecpv3e021j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8_p-Y7GrQfdOj4qjxFxDKsbQwsUWctfk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "256958228317-ijp69hvrsd9v0asb6ac4ffecpv3e021j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
